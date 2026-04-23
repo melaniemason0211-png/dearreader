@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Dear Reader,</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+
+    <nav>
+      <a href="index.html" class="brand">Dear Reader,</a>
+      <div class="nav-links">
+        <a href="index.html">today</a>
+        <a href="library.html">the library</a>
+        <a href="archive.html">the archive</a>
+        <a href="about.html" class="active">about</a>
+      </div>
+    </nav>
+
+    <section class="page-title">
+      <p class="section-eyebrow">A note</p>
+      <h1>About</h1>
+
+      <svg class="sprig" width="110" height="20" viewBox="0 0 110 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M 55 10 Q 40 9, 24 8" stroke="#A8BC94" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+        <path d="M 55 10 Q 70 9, 86 8" stroke="#A8BC94" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+        <ellipse cx="38" cy="6" rx="3.5" ry="1.4" fill="#B4C4A0" transform="rotate(-15 38 6)"/>
+        <ellipse cx="72" cy="6" rx="3.5" ry="1.4" fill="#B4C4A0" transform="rotate(15 72 6)"/>
+        <ellipse cx="30" cy="11" rx="3" ry="1.2" fill="#B4C4A0" transform="rotate(15 30 11)"/>
+        <ellipse cx="80" cy="11" rx="3" ry="1.2" fill="#B4C4A0" transform="rotate(-15 80 11)"/>
+        <circle cx="55" cy="10" r="2" fill="#E8C7BB"/>
+        <circle cx="55" cy="10" r="1" fill="#C48874"/>
+      </svg>
+    </section>
+
+    <div class="prose">
+      <p><em>Dear Reader,</em> is a celebration of the timeless classics that have shaped how we read, love, and argue with the world. Each morning brings a new letter &mdash; one voice from the shelves, one character who has stayed with us.</p>
+      <p>What draws us back to these books is how current they still feel. The ballrooms and carriages have gone, but the feelings have not &mdash; we are still Elizabeth refusing a proposal that does not move her, Jane holding her ground when the world asks her to bend, Jo reaching for the pen when every other door has closed. The stories are old; the hearts inside them are ours.</p>
+      <p>The library begins with fifteen essentials and grows into a longer shelf of fifty-one further classics, for anyone who wishes to wander deeper into the stacks. The archive holds every letter we've written so far, waiting to be read again.</p>
+      <p>We hope you find something here that reminds you of why you first fell in love with books.</p>
+      <p class="signature" id="signature">&mdash; with warmth, from the library at Pemberley</p>
+    </div>
+
+    <div class="footer-note">
+      <svg class="sprig" width="110" height="20" viewBox="0 0 110 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M 55 10 Q 40 9, 24 8" stroke="#A8BC94" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+        <path d="M 55 10 Q 70 9, 86 8" stroke="#A8BC94" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+        <ellipse cx="38" cy="6" rx="3.5" ry="1.4" fill="#B4C4A0" transform="rotate(-15 38 6)"/>
+        <ellipse cx="72" cy="6" rx="3.5" ry="1.4" fill="#B4C4A0" transform="rotate(15 72 6)"/>
+        <ellipse cx="30" cy="11" rx="3" ry="1.2" fill="#B4C4A0" transform="rotate(15 30 11)"/>
+        <ellipse cx="80" cy="11" rx="3" ry="1.2" fill="#B4C4A0" transform="rotate(-15 80 11)"/>
+        <circle cx="55" cy="10" r="2" fill="#E8C7BB"/>
+        <circle cx="55" cy="10" r="1" fill="#C48874"/>
+      </svg>
+      <p>pull up a chair and stay a while</p>
+    </div>
+
+  </main>
+
+  <script src="pairings.js"></script>
+  <script>
+    document.getElementById('signature').innerHTML = '\u2014 with warmth, ' + dearReaderSignoff();
+  </script>
+</body>
+</html>
